@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error-container": "#93000a",
+                    "tertiary": "#755b00",
+                    "surface-container-high": "#e8e8e8",
+                    "on-secondary-fixed": "#291806",
+                    "surface-bright": "#f9f9f9",
+                    "inverse-on-surface": "#f1f1f1",
+                    "inverse-surface": "#2f3131",
+                    "secondary": "#725a42",
+                    "primary-fixed": "#ffdada",
+                    "on-surface-variant": "#584141",
+                    "on-background": "#1a1c1c",
+                    "background": "#f9f9f9",
+                    "on-tertiary-fixed-variant": "#594400",
+                    "on-error": "#ffffff",
+                    "on-surface": "#1a1c1c",
+                    "primary": "#570013",
+                    "on-secondary-fixed-variant": "#59422c",
+                    "on-primary-container": "#ff828a",
+                    "surface-variant": "#e2e2e2",
+                    "surface": "#f9f9f9",
+                    "on-secondary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed-variant": "#8e0f28",
+                    "on-primary": "#ffffff",
+                    "primary-fixed-dim": "#ffb3b5",
+                    "tertiary-fixed-dim": "#eec143",
+                    "outline": "#8c7071",
+                    "surface-dim": "#dadada",
+                    "on-tertiary-container": "#503d00",
+                    "surface-container-highest": "#e2e2e2",
+                    "on-tertiary-fixed": "#241a00",
+                    "outline-variant": "#e0bfbf",
+                    "on-tertiary": "#ffffff",
+                    "surface-tint": "#af2b3e",
+                    "surface-container-low": "#f3f3f3",
+                    "secondary-fixed": "#fedcbe",
+                    "error-container": "#ffdad6",
+                    "inverse-primary": "#ffb3b5",
+                    "on-secondary-container": "#796048",
+                    "secondary-container": "#fedcbe",
+                    "on-primary-fixed": "#40000b",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-container": "#d0a629",
+                    "tertiary-fixed": "#ffdf92",
+                    "surface-container": "#eeeeee",
+                    "secondary-fixed-dim": "#e1c1a4",
+                    "primary-container": "#800020"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "2.5rem",
+                    "xxl": "4rem",
+                    "lg": "1.5rem",
+                    "margin-desktop": "5rem",
+                    "unit": "8px",
+                    "sm": "0.5rem",
+                    "margin-mobile": "1rem",
+                    "gutter": "1.5rem",
+                    "xs": "0.25rem",
+                    "md": "1rem"
+            },
+            "fontFamily": {
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "headline-lg": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "label-md": ["Plus Jakarta Sans"],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "headline-xl": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .polka-dot-bg {
+            background-image: radial-gradient(#80002011 2px, transparent 0);
+            background-size: 24px 24px;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .star-decoration {
+            mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12,17.27L18.18,21L16.54,13.97L22,9.24L14.81,8.62L12,2L9.19,8.62L2,9.24L7.45,13.97L5.82,21L12,17.27Z'/%3E%3C/svg%3E");
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body-md text-on-surface polka-dot-bg">
+<!-- TopAppBar -->
+<header class="sticky top-0 w-full z-50 border-b border-stone-100 dark:border-stone-800 bg-white/90 dark:bg-stone-950/90 backdrop-blur-md shadow-[0_4px_20px_rgba(75,54,33,0.08)] dark:shadow-none">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
+<a href="#home" class="flex items-center gap-2 active:scale-95 transition-transform cursor-pointer">
+<span class="material-symbols-outlined text-2xl text-[#800020] dark:text-rose-500" data-icon="pets">pets</span>
+<h1 class="font-['Plus_Jakarta_Sans'] font-bold text-lg tracking-tight text-[#800020] dark:text-rose-400">毛孩與甜點 (Paws &amp; Pastries)</h1>
+</a>
+<a href="#location" class="bg-[#800020] text-white px-6 py-2 rounded-full font-label-md hover:opacity-90 active:scale-95 transition-all text-center">立即預約</a>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-4 md:px-margin-desktop space-y-xxl pb-xxl">
+<!-- Hero Section -->
+<section id="home" class="relative mt-8 rounded-xl overflow-hidden bg-primary-container text-white p-8 md:p-16 flex flex-col md:flex-row items-center gap-12">
+<div class="absolute top-4 right-8 opacity-20 transform rotate-12">
+<span class="material-symbols-outlined text-[120px]" data-icon="stars">stars</span>
+</div>
+<div class="z-10 flex-1 space-y-6">
+<div class="inline-flex items-center gap-2 bg-tertiary-container/30 px-4 py-1 rounded-full text-tertiary-fixed">
+<span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm">台中大里最萌甜點店</span>
+</div>
+<h2 class="font-headline-xl text-white">在這裡，<br/>幸福就是毛孩與甜點。</h2>
+<p class="font-body-lg text-white/90 max-w-md">一個專為狗狗與甜點愛好者打造的溫馨角落。我們提供天然無添加的寵物點心與法式手作甜點，讓您與愛犬共享悠閒的午後時光。</p>
+<div class="flex gap-4">
+<a href="#menu" class="bg-white text-primary font-label-md px-8 py-4 rounded-full flex items-center gap-2 hover:bg-tertiary-fixed transition-colors">
+                        探索美味 <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="flex-1 relative w-full aspect-square md:aspect-auto h-full min-h-[350px]">
+<img class="absolute inset-0 w-full h-full object-cover rounded-xl shadow-xl" data-alt="Happy golden retriever sitting next to a beautifully decorated strawberry cream cake on a rustic wooden table in a sunlit cafe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKZATQIeDGgMNUm-FIkypfEGA4JsCoE4QWj4qXYDLewQBpHOuE5gZjdBIdEx9EFTRJsX0PNCOd22bgOYckSdWUHw2rcLzgHhma8KeCauuNotP2BgvTIEszcTv3E2wi08LkbFrX3bmP-0iF-0-WMyg0udcPTyTuHAGFJSftgeISrTg0f4cPOWfE8j_aYP4T1imOs03nTIqDnDUTtOONOuiQaaZaZiy6J6Fo1EkcHFBpiLKFXSZ-KigG4nvpLvhAtnUN3dvTV_EhIUUp"/>
+<div class="absolute -bottom-4 -left-4 bg-tertiary-fixed p-4 rounded-lg shadow-lg rotate-[-5deg] hidden md:block">
+<p class="text-on-tertiary-fixed font-headline-md">100% 天然製作</p>
+</div>
+</div>
+</section>
+<!-- Features Bento Grid -->
+<section id="features" class="space-y-8">
+<div class="text-center space-y-2">
+<span class="text-primary font-label-md tracking-widest uppercase">Our Specials</span>
+<h2 class="font-headline-lg text-primary">為什麼選擇我們？</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Feature 1 -->
+<div class="bg-white p-8 rounded-xl border border-stone-100 shadow-[0_4px_20px_rgba(75,54,33,0.08)] space-y-4 hover:translate-y-[-8px] transition-transform duration-300">
+<div class="w-16 h-16 bg-primary-fixed rounded-full flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="bakery_dining">bakery_dining</span>
+</div>
+<h3 class="font-headline-md text-primary">毛孩專屬甜點</h3>
+<p class="text-on-surface-variant font-body-md">採用有機食材，低油低糖，專為狗狗腸胃設計的健康美味甜點。</p>
+</div>
+<!-- Feature 2 -->
+<div class="bg-[#4B3621] p-8 rounded-xl shadow-[0_4px_20px_rgba(75,54,33,0.08)] space-y-4 text-white hover:translate-y-[-8px] transition-transform duration-300">
+<div class="w-16 h-16 bg-tertiary-fixed rounded-full flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-3xl" data-icon="star_rate">star_rate</span>
+</div>
+<h3 class="font-headline-md">星光遊樂區</h3>
+<p class="text-stone-300 font-body-md">室內外連通的星系主題遊樂區，讓毛孩在星光熠熠的環境中自在奔跑。</p>
+</div>
+<!-- Feature 3 -->
+<div class="bg-white p-8 rounded-xl border border-stone-100 shadow-[0_4px_20px_rgba(75,54,33,0.08)] space-y-4 hover:translate-y-[-8px] transition-transform duration-300">
+<div class="w-16 h-16 bg-secondary-container rounded-full flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-3xl" data-icon="cake">cake</span>
+</div>
+<h3 class="font-headline-md text-primary">職人手作甜點</h3>
+<p class="text-on-surface-variant font-body-md">由旅法甜點師研發，選用頂級鮮奶油與季節水果，為人類賓客帶來極致味蕾享受。</p>
+</div>
+</div>
+</section>
+<!-- Menu Section -->
+<section id="menu" class="space-y-12">
+<div class="flex flex-col md:flex-row justify-between items-end gap-6">
+<div class="space-y-2">
+<h2 class="font-headline-lg text-primary flex items-center gap-3">
+                        精選菜單
+                        <span class="material-symbols-outlined text-tertiary-container text-4xl" data-icon="auto_awesome" data-weight="fill" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</h2>
+<p class="text-on-surface-variant">每日新鮮現做，限量供應。</p>
+</div>
+<div class="flex gap-2">
+<button class="px-6 py-2 rounded-full border-2 border-primary text-primary font-label-md active:bg-primary active:text-white transition-all">全部</button>
+<button class="px-6 py-2 rounded-full bg-stone-100 text-on-surface-variant font-label-md hover:bg-stone-200 transition-all">主人甜點</button>
+<button class="px-6 py-2 rounded-full bg-stone-100 text-on-surface-variant font-label-md hover:bg-stone-200 transition-all">狗狗餐點</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Item 1 -->
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl aspect-[4/5] mb-4 shadow-lg">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Exquisite strawberry chiffon cake with fresh berries and light whipped cream on a ceramic plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCczBvAfhGpb7GyUt5UT5ehN0k5y9STZPCyEoNtGOQT2Zxx_BmM8i-Dv4hzflm3l-MyUS4K-5N2lvxQXkzTUd9G3pBGb4tdBDH_aci-oHnMsJbcPg7XQ4-gi8sXfR89zWu4vDyt2Obu9hfMMQmPsPx6TAbF_24jMyPPT0LgeJl76LMJ15IDD7K374rYj1jwKJa1gq97jH183FcpELn20VvLoauZEFfVvgX0ms2cLUC-iNvSpJntq7j6lNCUcDh6-3dsEh7A5KkKT_Nq"/>
+<div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-4 py-2 rounded-full shadow-md">
+<span class="text-primary font-bold">$180</span>
+</div>
+</div>
+<h4 class="font-headline-md text-primary group-hover:text-tertiary transition-colors">草莓戚風蛋糕</h4>
+<p class="text-on-surface-variant font-body-md">輕盈綿密的戚風蛋糕搭配大湖新鮮草莓與特調鮮奶油。</p>
+</div>
+<!-- Item 2 -->
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl aspect-[4/5] mb-4 shadow-lg">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="French lemon tart with crisp pastry base and smooth lemon curd filling, decorated with a small meringue star" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOn7YbbVVRBEdtuhowVxr5FLALvIbokElVBguTP4MiFhDHKkTxF16VN7weFHhNcBoWrqTc_UscYMGAfcqg2II6enKEdOf0ACNhYykYC1s4g31y-FalLSz8LiDaYkzIIZVzbSg6ia5VSUVHzIsH3wLp6Yo_ewRsU4VQyIDIHGHfcZ1gXGm6_G7fAvvQ5uFgUR8fRJsF204hgdoAs1b49Ej49poJ3scFOuYAs8xa9C0w6AGafFuIyJzYnC0AoizWq5EbynX_IrD3G7_n"/>
+<div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-4 py-2 rounded-full shadow-md">
+<span class="text-primary font-bold">$160</span>
+</div>
+</div>
+<h4 class="font-headline-md text-primary group-hover:text-tertiary transition-colors">法式檸檬塔</h4>
+<p class="text-on-surface-variant font-body-md">屏東在地檸檬熬煮醬料，酸甜適中的法式經典風味。</p>
+</div>
+<!-- Item 3 -->
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl aspect-[4/5] mb-4 shadow-lg">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Colorful small dog-friendly macarons in a cute box, shaped like paws and stars" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIkK980N7qpmR3K5N2WeekyIVO6I5iSfaQrs450J60LigG0ijz-p2LwrL_s-MBaoNjzJ1sYP1q-T0pzuYX5jGPp1TmcnVaMVSrzAv6z-IS_UoLOq9dOqnjjMdzUtrXQUZ3net-fR3V-uFqDZjibc0A7trSNRPdwfYh8dr-b0YB6dF82xcilQHzPw_irAAgcJ86-rd6TamqGsTslA4i2pFC6UxvgxefUvXqkoEGGpi4kPRggOF_Xw80kvjGFa52gPU-RB-sKfCKIiks"/>
+<div class="absolute top-4 right-4 bg-tertiary-container px-4 py-2 rounded-full shadow-md">
+<span class="text-on-tertiary-container font-bold">$120</span>
+</div>
+<div class="absolute bottom-4 left-4">
+<span class="bg-primary text-white text-[10px] px-2 py-1 rounded-full uppercase tracking-tighter">Pet Friendly</span>
+</div>
+</div>
+<h4 class="font-headline-md text-primary group-hover:text-tertiary transition-colors">狗狗馬卡龍</h4>
+<p class="text-on-surface-variant font-body-md">使用羊奶粉與甜菜根調色，無糖健康，專為狗狗打造的法式享受。</p>
+</div>
+</div>
+</section>
+<!-- Loyalty Program -->
+<section id="membership" class="bg-tertiary-container rounded-xl p-8 md:p-12 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-[#80002011] rounded-full -mr-32 -mt-32"></div>
+<div class="flex flex-col md:flex-row items-center gap-8 relative z-10">
+<div class="flex-shrink-0">
+<div class="w-32 h-32 bg-white rounded-full flex items-center justify-center shadow-lg border-4 border-dashed border-tertiary">
+<span class="material-symbols-outlined text-[64px] text-tertiary" data-icon="card_membership">card_membership</span>
+</div>
+</div>
+<div class="flex-1 text-center md:text-left space-y-4">
+<h2 class="font-headline-lg text-on-tertiary-container">加入「毛孩俱樂部」</h2>
+<p class="text-on-tertiary-container font-body-lg">消費累積點數即可兌換「特製狗狗蛋糕」或「主人午茶組」。立即註冊，領取新會員首購 9 折優惠！</p>
+<div class="flex flex-wrap justify-center md:justify-start gap-4">
+<button class="bg-primary text-white px-8 py-3 rounded-full font-label-md shadow-lg hover:translate-y-[-2px] transition-transform">立即加入</button>
+<button class="bg-white/50 backdrop-blur-sm text-primary px-8 py-3 rounded-full font-label-md hover:bg-white transition-colors">瞭解更多</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Location Section -->
+<section id="location" class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div class="space-y-6">
+<div class="space-y-2">
+<h2 class="font-headline-lg text-primary">尋找我們</h2>
+<p class="text-on-surface-variant font-body-lg">我們位於台中大里的寧靜巷弄中，期待您與毛孩的蒞臨。</p>
+</div>
+<div class="space-y-4">
+<div class="flex items-center gap-4 group">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary transition-colors group-hover:bg-primary group-hover:text-white">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+</div>
+<div>
+<p class="font-label-md text-on-surface-variant">地址</p>
+<p class="font-headline-md text-primary">台中市大里區某某路 88 號</p>
+</div>
+</div>
+<div class="flex items-center gap-4 group">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary transition-colors group-hover:bg-primary group-hover:text-white">
+<span class="material-symbols-outlined" data-icon="schedule">schedule</span>
+</div>
+<div>
+<p class="font-label-md text-on-surface-variant">營業時間</p>
+<p class="font-headline-md text-primary">11:00 - 20:00 (週一公休)</p>
+</div>
+</div>
+<div class="flex items-center gap-4 group">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary transition-colors group-hover:bg-primary group-hover:text-white">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+</div>
+<div>
+<p class="font-label-md text-on-surface-variant">電話</p>
+<p class="font-headline-md text-primary">04-248X-XXXX</p>
+</div>
+</div>
+</div>
+</div>
+<div class="h-[400px] rounded-xl overflow-hidden shadow-2xl border-4 border-white">
+<img class="w-full h-full object-cover" data-alt="Stylized map showing Dali District in Taichung with a cute pet cafe icon marking the location" data-location="Dali, Taichung" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIr1G3v9qFYCq0Y3nusIcQvt1HCgIAf_2xveAUBRgf8q-EQgM3akxFQN_GnoVw3oOczR9_TwE6bftvaALMsW7fppg0VUaI4aKDnRoGnS9fn1MHGpUyaJrih455ENxkQDRLoWgT6sTb8RHbunbI9SI-IVJXUn-VTmrlwSAeJJNb15Youu4nJMJrteFS3RAVkdHFu1yFn6Dgww6xhzPhQCkYR9PyEMBx92ExzXL0r_XnMT-Fld_jQs0Y_3kQwYDuCs6HmPVUzCTIjdiz"/>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-t-[3rem] mt-12 bg-stone-50 dark:bg-stone-950 border-t-4 border-dashed border-stone-200 dark:border-stone-800">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-8 py-12 max-w-7xl mx-auto gap-6">
+<div class="flex flex-col items-center md:items-start gap-2">
+<span class="text-xl font-bold text-[#800020] dark:text-rose-400">毛孩與甜點 (Paws &amp; Pastries)</span>
+<p class="font-['Plus_Jakarta_Sans'] text-sm font-medium text-stone-500 dark:text-stone-400">© 2024 毛孩與甜點 (Paws &amp; Pastries). 版權所有。</p>
+</div>
+<div class="flex gap-8">
+<a href="#features" class="text-stone-500 dark:text-stone-400 hover:text-[#800020] dark:hover:text-rose-300 hover:translate-y-[-2px] transition-transform duration-200 cursor-pointer">關於我們</a>
+<a href="#menu" class="text-stone-500 dark:text-stone-400 hover:text-[#800020] dark:hover:text-rose-300 hover:translate-y-[-2px] transition-transform duration-200 cursor-pointer">美味甜點</a>
+<a href="#location" class="text-stone-500 dark:text-stone-400 hover:text-[#800020] dark:hover:text-rose-300 hover:translate-y-[-2px] transition-transform duration-200 cursor-pointer">尋找我們</a>
+<a href="#location" class="text-stone-500 dark:text-stone-400 hover:text-[#800020] dark:hover:text-rose-300 hover:translate-y-[-2px] transition-transform duration-200 cursor-pointer">聯絡我們</a>
+</div>
+<div class="flex gap-4">
+<a href="https://facebook.com" target="_blank" class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform" data-icon="facebook">social_leaderboard</a>
+<a href="https://instagram.com" target="_blank" class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform" data-icon="camera">camera</a>
+</div>
+</div>
+</footer>
+</body></html>
